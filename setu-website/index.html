@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Setu Industrial Partners — Plant Setup & Equipment Sourcing, Worldwide</title>
+<meta name="description" content="Setu Industrial Partners helps manufacturers set up plants anywhere — and bridges buyers and sellers of plant equipment. Site selection, technology sourcing, procurement, engineering and commissioning. Concept to Commissioning (C2C).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2314191e'/%3E%3Ctext x='50' y='71' font-family='Arial' font-size='62' font-weight='bold' fill='%232fae8c' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#14191e;        /* charcoal */
+    --ink-2:#1c232a;
+    --ink-3:#28323b;
+    --emerald:#1f8a70;
+    --emerald-2:#2fae8c;  /* brighter accent */
+    --emerald-soft:#e7f3ef;
+    --paper:#f5f6f6;
+    --paper-2:#eceeef;
+    --line:#e0e3e3;
+    --muted:#5c666e;
+    --white:#ffffff;
+    --maxw:1200px;
+    --radius:10px;
+    --shadow:0 24px 60px -28px rgba(20,25,30,.45);
+    --ff:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    --fb:'Inter',-apple-system,'Segoe UI',Roboto,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--fb);color:var(--ink);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4,h5{font-family:var(--ff);line-height:1.18;font-weight:800;letter-spacing:-.02em}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--emerald);margin-bottom:16px;font-family:var(--fb)}
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--emerald-2)}
+  .eyebrow.light{color:var(--emerald-2)}
+  section{padding:100px 0;position:relative}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:15px 30px;font-weight:700;font-size:.95rem;border-radius:8px;transition:.25s;cursor:pointer;border:2px solid transparent;font-family:var(--ff)}
+  .btn svg{width:17px;height:17px;transition:.25s}
+  .btn:hover svg{transform:translateX(3px)}
+  .btn-primary{background:var(--emerald);color:#fff;box-shadow:0 10px 26px -10px rgba(31,138,112,.65)}
+  .btn-primary:hover{background:var(--emerald-2);transform:translateY(-2px)}
+  .btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+  .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+
+  .reveal{opacity:0;transform:translateY(28px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* HEADER */
+  header{position:sticky;top:0;z-index:60;transition:.3s;background:rgba(20,25,30,.55);backdrop-filter:blur(10px)}
+  header.scrolled{background:rgba(16,20,24,.98);box-shadow:0 10px 30px -16px rgba(0,0,0,.6)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+  .brand{display:flex;align-items:center;gap:13px;color:#fff}
+  .brand-logo{height:50px;width:auto;display:block}
+  footer .brand-logo{height:46px}
+  .brand .mark{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,var(--emerald),var(--emerald-2));font-family:var(--ff);font-weight:800;font-size:1.35rem;color:#fff;box-shadow:0 6px 16px -6px rgba(47,174,140,.8)}
+  .brand .bn{font-family:var(--ff);font-weight:800;font-size:1.12rem;letter-spacing:.04em;line-height:1.1}
+  .brand .bn small{display:block;font-size:.58rem;font-weight:600;letter-spacing:.24em;color:var(--emerald-2);text-transform:uppercase;margin-top:2px}
+  .menu{display:flex;gap:32px;list-style:none}
+  .menu a{color:#cfd6dc;font-size:.9rem;font-weight:500;transition:.2s;position:relative;padding:4px 0}
+  .menu a:hover{color:#fff}
+  .menu a::after{content:"";position:absolute;left:0;bottom:-3px;width:0;height:2px;background:var(--emerald-2);transition:.25s}
+  .menu a:hover::after{width:100%}
+  .nav .btn{padding:11px 22px}
+  .burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:0;padding:6px}
+  .burger span{width:26px;height:2px;background:#fff;display:block;transition:.3s}
+
+  /* HERO */
+  .hero{position:relative;color:#fff;padding:140px 0 120px;overflow:hidden;background:radial-gradient(120% 120% at 82% 0%,#1f3a33 0%,#14191e 55%)}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.45;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='800'%3E%3Cg stroke='%232fae8c' stroke-width='1.1' opacity='.5' fill='none'%3E%3Cpath d='M120 760 L120 380 L210 380 L210 320 L330 320 L330 440 L440 440 L440 270 L545 270 L545 760'/%3E%3Cpath d='M650 760 L650 220 L735 220 L735 160 L820 160 L820 220 L905 220 L905 760'/%3E%3Cpath d='M1000 760 L1000 350 L1085 350 L1085 290 L1230 290 L1230 760'/%3E%3Cline x1='0' y1='760' x2='1400' y2='760' stroke-width='2'/%3E%3Ccircle cx='735' cy='128' r='15'/%3E%3Cpath d='M724 142 L746 142 L740 220 L730 220 Z'/%3E%3C/g%3E%3Cg fill='%232fae8c' opacity='.5'%3E%3Crect x='200' y='358' width='14' height='14'/%3E%3Crect x='410' y='248' width='14' height='14'/%3E%3Crect x='1055' y='268' width='14' height='14'/%3E%3C/g%3E%3C/svg%3E") right bottom/cover no-repeat}
+  .hero::after{content:"";position:absolute;left:-10%;top:-30%;width:60%;height:120%;background:radial-gradient(circle,rgba(47,174,140,.18),transparent 60%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:2}
+  .tagchip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:7px 16px;border-radius:30px;font-size:.78rem;font-weight:600;letter-spacing:.04em;margin-bottom:26px}
+  .tagchip .pulse{width:8px;height:8px;border-radius:50%;background:var(--emerald-2);box-shadow:0 0 0 0 rgba(47,174,140,.7);animation:pulse 2.2s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(47,174,140,0)}100%{box-shadow:0 0 0 0 rgba(47,174,140,0)}}
+  .hero h1{font-size:clamp(2.3rem,5vw,3.9rem);max-width:18ch;margin-bottom:24px;letter-spacing:-.03em}
+  .hero h1 span{color:var(--emerald-2)}
+  .hero p.lead{font-size:1.2rem;color:#c2ccc8;max-width:62ch;margin-bottom:38px}
+  .hero .cta{display:flex;gap:16px;flex-wrap:wrap}
+  .hero .stats{display:flex;gap:50px;margin-top:72px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);padding-top:38px}
+  .hero .stats .s b{display:block;font-size:2.3rem;color:#fff;font-weight:800;font-family:var(--ff)}
+  .hero .stats .s b span{color:var(--emerald-2)}
+  .hero .stats .s small{font-size:.85rem;color:#94a39c;letter-spacing:.02em}
+
+  /* TRUST BAR */
+  .trust{background:var(--ink);border-top:1px solid rgba(255,255,255,.07);padding:30px 0}
+  .trust .wrap{display:flex;align-items:center;gap:30px;flex-wrap:wrap;justify-content:center}
+  .trust .lbl{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:#7e8b85;font-weight:600}
+  .trust .logos{display:flex;flex-wrap:wrap;gap:14px 36px;justify-content:center;align-items:center}
+  .trust .logos span{font-family:var(--ff);font-weight:800;color:#a9b6b0;font-size:1.1rem;opacity:.75;transition:.2s}
+  .trust .logos span:hover{opacity:1;color:#fff}
+
+  /* ABOUT */
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  h2.st{font-size:clamp(1.8rem,3.2vw,2.6rem);margin-bottom:22px;letter-spacing:-.025em}
+  .lead-muted{color:var(--muted);font-size:1.05rem;margin-bottom:16px}
+  .about-card-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .mini{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;border-top:3px solid var(--emerald);transition:.25s}
+  .mini:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .mini b{display:block;font-size:1.05rem;color:var(--ink);font-family:var(--ff);margin-bottom:4px}
+  .mini span{font-size:.9rem;color:var(--muted)}
+
+  /* SERVICES */
+  #services{background:var(--paper)}
+  .head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:50px}
+  .head-row .lead-muted{max-width:46ch;margin:0}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;transition:.3s;position:relative;overflow:hidden}
+  .svc::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--emerald-2),var(--emerald));transition:.4s}
+  .svc:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+  .svc:hover::before{width:100%}
+  .svc .ic{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;margin-bottom:20px;background:linear-gradient(135deg,var(--ink),var(--ink-3));color:var(--emerald-2)}
+  .svc .ic svg{width:27px;height:27px}
+  .svc h3{font-size:1.22rem;margin-bottom:11px}
+  .svc p{color:var(--muted);font-size:.96rem}
+
+  /* PROCESS */
+  #process{background:var(--ink);color:#fff;overflow:hidden}
+  #process .lead-muted{color:#94a39c}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:step}
+  .step{position:relative;padding:30px 24px;background:linear-gradient(180deg,#1e2b2660,#1c232a);border-radius:var(--radius);border:1px solid rgba(255,255,255,.08);transition:.3s}
+  .step:hover{border-color:var(--emerald-2);transform:translateY(-5px)}
+  .step::before{counter-increment:step;content:"0" counter(step);font-family:var(--ff);font-size:2.6rem;font-weight:800;color:var(--emerald-2);display:block;margin-bottom:14px}
+  .step h4{font-size:1.1rem;margin-bottom:9px}
+  .step p{color:#94a39c;font-size:.9rem}
+
+  /* WHY */
+  .why-list{list-style:none}
+  .why-list li{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .why-list li:last-child{border-bottom:0}
+  .why-list .chk{flex:none;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--emerald),var(--emerald-2));color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;margin-top:3px}
+  .why-list h4{font-size:1.08rem;margin-bottom:3px}
+  .why-list p{color:var(--muted);font-size:.94rem}
+  .why-panel{background:linear-gradient(160deg,var(--ink),#1f3a33);color:#fff;border-radius:16px;padding:48px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+  .why-panel::after{content:"";position:absolute;right:-40px;bottom:-40px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(47,174,140,.3),transparent 65%)}
+  .why-panel .eyebrow{color:var(--emerald-2)}
+  .why-panel h3{font-size:1.55rem;margin-bottom:16px;position:relative;z-index:1}
+  .why-panel p{color:#bcc8c2;position:relative;z-index:1}
+  .why-panel .big{font-size:3.2rem;font-weight:800;color:var(--emerald-2);line-height:1;font-family:var(--ff)}
+
+  /* INDUSTRIES */
+  #industries{background:var(--paper)}
+  .ind-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .ind{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;align-items:center;gap:16px;transition:.25s}
+  .ind:hover{border-color:var(--emerald-2);background:var(--emerald-soft);transform:translateY(-3px);box-shadow:var(--shadow)}
+  .ind .ic{width:48px;height:48px;flex:none;border-radius:12px;background:var(--paper-2);display:grid;place-items:center;color:var(--emerald);transition:.25s}
+  .ind:hover .ic{background:var(--ink);color:var(--emerald-2)}
+  .ind .ic svg{width:25px;height:25px}
+  .ind h4{font-size:1.02rem}
+  .ind p{font-size:.84rem;color:var(--muted)}
+
+  /* QUOTE BAND */
+  .band{background:linear-gradient(135deg,var(--ink),#1f3a33);color:#fff;text-align:center;padding:80px 0;position:relative;overflow:hidden}
+  .band::before{content:"\201C";position:absolute;left:50%;top:10px;transform:translateX(-50%);font-family:Georgia,serif;font-size:11rem;color:rgba(47,174,140,.2);line-height:1}
+  .band .wrap{position:relative;z-index:1;max-width:880px}
+  .band p{font-family:var(--ff);font-size:clamp(1.3rem,2.6vw,1.85rem);font-weight:600;line-height:1.4;letter-spacing:-.01em}
+  .band cite{display:block;margin-top:24px;color:var(--emerald-2);font-style:normal;font-weight:600;font-size:.95rem;letter-spacing:.04em}
+
+  /* FOUNDER */
+  .founder-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:58px;align-items:center}
+  .founder-card{background:linear-gradient(160deg,var(--ink),#1f3a33);border-radius:18px;padding:44px;color:#fff;text-align:center;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+  .founder-card::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,transparent 55%,rgba(31,138,112,.4))}
+  .avatar{width:132px;height:132px;border-radius:50%;margin:0 auto 22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--emerald),var(--emerald-2));font-size:2.7rem;font-weight:800;font-family:var(--ff);color:#fff;border:5px solid rgba(255,255,255,.14);position:relative;z-index:1}
+  .founder-card h3{font-size:1.45rem;position:relative;z-index:1}
+  .founder-card .role{color:var(--emerald-2);font-weight:600;font-size:.92rem;margin-bottom:20px;position:relative;z-index:1}
+  .founder-card .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;position:relative;z-index:1}
+  .founder-card .pills span{font-size:.73rem;background:rgba(255,255,255,.1);padding:6px 13px;border-radius:20px;color:#cdd6d2}
+  .founder-grid blockquote{border-left:3px solid var(--emerald);padding:8px 0 8px 24px;font-size:1.18rem;color:var(--ink);font-style:italic;margin:0 0 22px;font-family:var(--ff);font-weight:500}
+  .cred{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+  .cred div{background:var(--paper);border-radius:var(--radius);padding:18px 20px;border-left:3px solid var(--emerald)}
+  .cred b{display:block;color:var(--ink);font-family:var(--ff)}
+  .cred span{font-size:.85rem;color:var(--muted)}
+
+  /* PROJECTS */
+  #projects{background:var(--ink);color:#fff}
+  #projects .lead-muted{color:#94a39c}
+  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .proj{background:linear-gradient(180deg,#1e2b2640,#1c232a);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:30px;transition:.3s}
+  .proj:hover{border-color:var(--emerald-2);transform:translateY(-5px)}
+  .proj .tag{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--emerald-2);font-weight:700}
+  .proj h4{font-size:1.12rem;margin:10px 0 9px}
+  .proj p{color:#94a39c;font-size:.9rem}
+
+  /* CTA */
+  .cta-band{background:linear-gradient(120deg,var(--emerald),var(--emerald-2));color:#fff;text-align:center;padding:74px 0}
+  .cta-band h2{font-size:clamp(1.7rem,3.2vw,2.4rem);margin-bottom:14px}
+  .cta-band p{font-size:1.1rem;max-width:56ch;margin:0 auto 28px;color:#eafaf4}
+  .cta-band .btn{background:var(--ink);color:#fff}
+  .cta-band .btn:hover{background:var(--ink-2);transform:translateY(-2px)}
+
+  /* CONTACT */
+  #contact{background:var(--paper)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:58px}
+  .contact-info .row{display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-bottom:1px solid var(--line)}
+  .contact-info .row:last-child{border-bottom:0}
+  .contact-info .ic{flex:none;width:48px;height:48px;border-radius:12px;background:var(--ink);color:var(--emerald-2);display:grid;place-items:center}
+  .contact-info .ic svg{width:22px;height:22px}
+  .contact-info b{display:block;font-family:var(--ff)}
+  .contact-info a,.contact-info span{color:var(--muted);font-size:.96rem}
+  .contact-info a:hover{color:var(--emerald)}
+  form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:38px;box-shadow:var(--shadow)}
+  form label{display:block;font-size:.8rem;font-weight:700;margin:15px 0 6px;color:var(--ink);font-family:var(--ff)}
+  form input,form textarea,form select{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:8px;font-family:inherit;font-size:.95rem;background:var(--paper);transition:.2s}
+  form input:focus,form textarea:focus,form select:focus{outline:none;border-color:var(--emerald);background:#fff;box-shadow:0 0 0 3px rgba(31,138,112,.14)}
+  form .btn{width:100%;justify-content:center;margin-top:24px;border:0}
+
+  /* FOOTER */
+  footer{background:#0e1216;color:#94a39c;padding:70px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:42px;border-bottom:1px solid rgba(255,255,255,.08)}
+  footer .brand{margin-bottom:18px}
+  footer p{font-size:.92rem;max-width:40ch}
+  footer h5{color:#fff;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px;font-family:var(--fb);font-weight:700}
+  footer ul{list-style:none}
+  footer ul li{margin-bottom:11px}
+  footer ul a{font-size:.92rem;transition:.2s}
+  footer ul a:hover{color:var(--emerald-2)}
+  .copy{padding-top:26px;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  @media(max-width:920px){
+    .menu,.nav>.btn{display:none}
+    .burger{display:flex}
+    .menu.open{display:flex;position:absolute;top:78px;left:0;right:0;flex-direction:column;background:var(--ink);padding:18px 26px;gap:4px;border-bottom:1px solid rgba(255,255,255,.1)}
+    .menu.open li a{display:block;padding:11px 0}
+    .grid-2,.founder-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+    .svc-grid,.steps,.ind-grid,.proj-grid{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    section{padding:70px 0}
+  }
+  @media(max-width:560px){
+    .svc-grid,.steps,.ind-grid,.proj-grid,.about-card-grid,.cred,.foot-grid{grid-template-columns:1fr}
+    .hero .stats{gap:30px}
+    .hero .stats .s b{font-size:1.9rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#home" class="brand">
+      <img src="setu_logo_dark.png" class="brand-logo" alt="Setu Industrial Partners">
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#why">Why Setu</a></li>
+      <li><a href="#founder">Leadership</a></li>
+      <li><a href="#projects">Track Record</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="tagchip"><span class="pulse"></span> Concept to Commissioning · C2C</div>
+    <h1>Your bridge to building plants — and sourcing the right equipment — <span>anywhere.</span></h1>
+    <p class="lead">Setu Industrial Partners helps manufacturers set up plants wherever it makes sense — in their own country or abroad — and bridges buyers and sellers of plant machinery and equipment. From site strategy and technology sourcing to procurement, engineering and commissioning, we are your single, accountable point of contact.</p>
+    <div class="cta">
+      <a href="#contact" class="btn btn-primary">Start Your Project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#services" class="btn btn-ghost">Explore Services</a>
+    </div>
+    <div class="stats">
+      <div class="s reveal"><b>30<span>+</span></b><small>Years of plant &amp; project expertise</small></div>
+      <div class="s reveal"><b>250 MW<span>×4</span></b><small>Hydro power project scale delivered</small></div>
+      <div class="s reveal"><b>5,000<span> T</span></b><small>Largest silo project commissioned</small></div>
+      <div class="s reveal"><b>3<span> Continents</span></b><small>Of international market experience</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust">
+  <div class="wrap">
+    <span class="lbl">Project experience across</span>
+    <div class="logos">
+      <span>Holcim</span><span>L&amp;T Hazira</span><span>Mectech</span><span>Triveni Engineering</span><span>Enexco</span><span>VA Tech</span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap grid-2">
+    <div class="reveal">
+      <span class="eyebrow">Who We Are</span>
+      <h2 class="st">"Setu" means bridge — and that is exactly our role</h2>
+      <p class="lead-muted">We bridge two sides of every plant project. On one side, manufacturers who want to build or expand a plant — anywhere in the world. On the other, the right locations, technology, vendors and equipment to make it happen at optimum cost.</p>
+      <p class="lead-muted">We also connect the market itself: helping plant-builders find the right equipment and suppliers, and helping equipment manufacturers and sellers reach the right buyers. Whether you're setting up in your home country or abroad, we manage the journey end-to-end — feasibility and costing through to erection and commissioning.</p>
+      <p class="lead-muted">Our expertise spans oleochemicals, edible oil refining, biodiesel, hydro power and cement plants — backed by decades of hands-on delivery across three continents.</p>
+    </div>
+    <div class="about-card-grid reveal">
+      <div class="mini"><b>Plant Setup</b><span>Greenfield, anywhere — home country or abroad</span></div>
+      <div class="mini"><b>Equipment Bridge</b><span>Matching the right buyers and sellers of machinery</span></div>
+      <div class="mini"><b>Sourcing</b><span>World-class technology &amp; vendors at optimum cost</span></div>
+      <div class="mini"><b>Engineering</b><span>Process, BOP, civil, mechanical, electrical &amp; automation</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <span class="eyebrow">What We Do</span>
+        <h2 class="st">From plant setup to equipment matchmaking</h2>
+      </div>
+      <p class="lead-muted">Whatever stage you're at — an idea, a feasibility study, sourcing machinery, or selling it — we plug in and take ownership.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 0114 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3>Plant Setup &amp; Site Advisory</h3>
+        <p>We help you decide where to build — in your own country or abroad — weighing raw-material access, logistics, incentives and infrastructure.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg></div>
+        <h3>Equipment &amp; Technology Sourcing</h3>
+        <p>We find the right machinery and technology from world-class global vendors, and negotiate it for you at a highly optimum, affordable cost.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 8h10M7 8a3 3 0 100-6 3 3 0 000 6zM17 8a3 3 0 100-6 3 3 0 000 6zM7 16h10M7 16a3 3 0 110 6 3 3 0 010-6zm10 0a3 3 0 110 6 3 3 0 010-6z"/></svg></div>
+        <h3>Buyer–Seller Matchmaking</h3>
+        <p>A two-sided bridge: we connect plant-builders with the right equipment suppliers, and help equipment makers and sellers reach genuine, qualified buyers.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 6l1.5 12.5A2 2 0 006.5 20h11a2 2 0 002-1.5L21 6"/><path d="M9 10v6M15 10v6"/></svg></div>
+        <h3>Procurement &amp; Vendor Development</h3>
+        <p>End-to-end procurement, vendor finalization, BOM costing and logistics — across domestic and cross-border supply chains, delivered on time.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h3>Process &amp; Plant Engineering</h3>
+        <p>Process design, feasibility reports and Balance of Plant (BOP) — covering civil, mechanical, electrical, instrumentation and automation.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2l6 6-9 9-6 1 1-6 9-9z"/><path d="M2 22h8"/></svg></div>
+        <h3>Erection &amp; Commissioning</h3>
+        <p>Skilled teams install and start up steel structures, process plants and equipment — plus EPC for boilers, power plants, ETP &amp; WTP utilities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <span class="eyebrow light">How We Work</span>
+        <h2 class="st">Concept to Commissioning, managed for you</h2>
+      </div>
+      <p class="lead-muted">A clear, accountable path from your first idea to a running plant.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h4>Concept &amp; Feasibility</h4><p>We assess your goal, conceptualize the plant, and prepare a feasibility report with location options and indicative costing.</p></div>
+      <div class="step reveal"><h4>Design &amp; Sourcing</h4><p>Process design and BOP, then sourcing of technology, machinery and vendors at the most optimum cost.</p></div>
+      <div class="step reveal"><h4>Procurement &amp; Build</h4><p>Vendor finalization, procurement, fabrication, civil and engineering execution — managed and cost-controlled.</p></div>
+      <div class="step reveal"><h4>Commission &amp; Handover</h4><p>Erection, commissioning, SOPs, manpower and a smooth handover to a fully operational plant.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap grid-2">
+    <div class="reveal">
+      <span class="eyebrow">Why Work With Setu</span>
+      <h2 class="st">Local knowledge, global standards</h2>
+      <ul class="why-list">
+        <li><span class="chk">✓</span><div><h4>We know where to build</h4><p>Location strategy across geographies — incentives, raw-material proximity, ports and industrial corridors.</p></div></li>
+        <li><span class="chk">✓</span><div><h4>We know who to source from</h4><p>A deep, vetted network of equipment makers, fabricators and suppliers across global markets.</p></div></li>
+        <li><span class="chk">✓</span><div><h4>We bridge both sides of the deal</h4><p>Buyers find trusted equipment; sellers find genuine buyers — with us managing the match.</p></div></li>
+        <li><span class="chk">✓</span><div><h4>One accountable partner</h4><p>A single point of contact from concept to commissioning — no juggling a dozen vendors.</p></div></li>
+      </ul>
+    </div>
+    <div class="why-panel reveal">
+      <span class="eyebrow">Proven Reach</span>
+      <h3>Markets developed across Russia, Africa, Iran &amp; the Middle East</h3>
+      <p style="margin-bottom:28px">Experience exporting edible oil refining, biodiesel and oleochemical solutions into international markets — and bringing that global standard to every engagement.</p>
+      <div class="big">300+</div>
+      <p>workforce managed across plant operations, contractual and on-roll.</p>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section id="industries">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <span class="eyebrow">Sectors We Serve</span>
+        <h2 class="st">Deep expertise across process &amp; heavy industry</h2>
+      </div>
+    </div>
+    <div class="ind-grid">
+      <div class="ind reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6M8 6l4-4 4 4M5 22h14l-2-10H7L5 22z"/></svg></div><div><h4>Edible Oil &amp; Fats</h4><p>Refining &amp; solvent extraction plants</p></div></div>
+      <div class="ind reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><div><h4>Oleochemicals</h4><p>Fatty acids, glycerine &amp; derivatives</p></div></div>
+      <div class="ind reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 22h18M6 22V8l6-4 6 4v14M10 22v-5h4v5"/></svg></div><div><h4>Biodiesel</h4><p>Turnkey biodiesel plant solutions</p></div></div>
+      <div class="ind reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9M5 10v11h14V10"/><path d="M9 21v-6h6v6"/></svg></div><div><h4>Soap &amp; Detergents</h4><p>FMCG manufacturing facilities</p></div></div>
+      <div class="ind reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 11-14h-7l0-6z"/></svg></div><div><h4>Hydro Power</h4><p>Turbines, casings &amp; heavy components</p></div></div>
+      <div class="ind reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M7 9V5h10v4M7 21v-6h4v6"/></svg></div><div><h4>Cement Plants</h4><p>Silos, mills, conveyors &amp; structures</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE BAND -->
+<div class="band">
+  <div class="wrap">
+    <p>"From concept to commissioning, our job is to make sure a plant gets built right, sourced smart, and runs profitably — and that the right buyers and sellers find each other."</p>
+    <cite>— Masood Hasan, Founder &amp; Principal Consultant</cite>
+  </div>
+</div>
+
+<!-- FOUNDER -->
+<section id="founder">
+  <div class="wrap">
+    <div class="head-row reveal" style="margin-bottom:46px">
+      <div>
+        <span class="eyebrow">Leadership</span>
+        <h2 class="st">Backed by 30+ years on the plant floor</h2>
+      </div>
+    </div>
+    <div class="founder-grid">
+      <div class="founder-card reveal">
+        <div class="avatar">MH</div>
+        <h3>Masood Hasan</h3>
+        <div class="role">Founder &amp; Principal Consultant</div>
+        <div class="pills">
+          <span>Business Development</span><span>Plant Operations</span><span>Project Management</span><span>Procurement</span><span>Quality Assurance</span><span>Strategic Planning</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <blockquote>A single point of accountability — from where you build, to what you source, to who you sell it to.</blockquote>
+        <p class="lead-muted">A senior management professional with 30+ years across heavy and medium equipment manufacturing, business development and turnkey plant projects. Masood has led international market expansion (Africa, Iran, Russia), directed manufacturing of critical process equipment, and managed procurement and commissioning for edible oil, oleochemical, hydro power and cement projects.</p>
+        <div class="cred">
+          <div><b>B.Tech, Mechanical</b><span>+ Diploma in Mechanical Engineering &amp; CNC</span></div>
+          <div><b>GM – Business Development</b><span>Mectech Process Engineers (Mectech Group)</span></div>
+          <div><b>250 MW×4 Hydro</b><span>Karcham Wangtoo project components</span></div>
+          <div><b>5,000 T Silo</b><span>Holcim Bangladesh — delivered &amp; commissioned</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <span class="eyebrow light">Track Record</span>
+        <h2 class="st">Decades of delivered, commissioned projects</h2>
+      </div>
+      <p class="lead-muted">A selection of project experience our leadership brings to every engagement.</p>
+    </div>
+    <div class="proj-grid">
+      <div class="proj reveal"><span class="tag">Hydro Power</span><h4>250 MW×4 Karcham Wangtoo</h4><p>Fabrication &amp; machining of draft tubes, spiral casings and spherical butterfly valves for a large hydro-power project.</p></div>
+      <div class="proj reveal"><span class="tag">Cement</span><h4>5,000 T Silo — Holcim Bangladesh</h4><p>Directed completion of a 5,000 T capacity silo plus 2,500 MT steel building fabrication.</p></div>
+      <div class="proj reveal"><span class="tag">Hydro Power</span><h4>Teesta Pelton Turbines</h4><p>600 MT Pelton turbine casings and 5-jet Pelton casing fabrication and machining.</p></div>
+      <div class="proj reveal"><span class="tag">Oleochemicals</span><h4>Oleochemical &amp; Biodiesel Plants</h4><p>Manufacturing of deodorizers and heat exchangers for solvent extraction, biodiesel and oleochemical plants.</p></div>
+      <div class="proj reveal"><span class="tag">International</span><h4>Africa · Iran · Russia Expansion</h4><p>Market penetration for edible oil refining, biodiesel and oleochemical turnkey solutions.</p></div>
+      <div class="proj reveal"><span class="tag">Process Equipment</span><h4>High-Shear Mixers &amp; Agitators</h4><p>High-RPM shear mixers, gravity filters for oil dewaxing and low-RPM heavy agitator vessels.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <div class="wrap reveal">
+    <h2>Building a plant, sourcing equipment, or selling it?</h2>
+    <p>Tell us what you need. We'll come back with where to build, what to source, who to buy from — or who to sell to. Concept to commissioning.</p>
+    <a href="#contact" class="btn">Book a Free Consultation</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="head-row reveal" style="margin-bottom:46px">
+      <div>
+        <span class="eyebrow">Get In Touch</span>
+        <h2 class="st">Let's bridge your next project</h2>
+      </div>
+      <p class="lead-mut
